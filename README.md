@@ -417,7 +417,7 @@ Example:
 
 ```js
 await sock.newsletterFollow(
-  "120363000000000000@newsletter"
+  "120363413064811986@newsletter"
 );
 ```
 
@@ -524,7 +524,7 @@ Having trouble installing or configuring IGA BAILEYS?
 Contact the developer for assistance.
 
 - Developer: [@IgaBakarV1](https://t.me/IgaBakarV1)
-- Update Channel: [@infobaileys](https://t.me/infobaileys)
+- Update Channel: [@vylotestimoni](https://whatsapp.com/channel/0029Vb9BMJJDOQIYyKVTB60i)
 
 ---
 
