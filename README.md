@@ -2,7 +2,7 @@
 # 🚀 IGA BAILEYS
 
 <p align="center">
-  <img src="https://j.top4top.io/p_3965u41qq1.jpg" width="160" alt="IGA BAILEYS">
+  <img src="https://autoresbot.com/tmp_files/16e90ce4fd1befe64a34c2c7d1e34332.jpg" width="160" alt="IGA BAILEYS">
 </p>
 
 <p align="center">
