@@ -1,10 +1,10 @@
 {
-  "name": "@SakataOffcReal/baileys",
+  "name": "@iga-hub/igabaileys",
   "type": "module",
   "version": "2.0.0",
-  "description": "Baileys - sakata fork of Baileys: WhatsApp Web WebSocket library with merged extra socket layers (privacy, interop, GraphQL, message builder), sticker packs and SQLite auth state",
+  "description": "Baileys - iga fork of Baileys: WhatsApp Web WebSocket library with merged extra socket layers (privacy, interop, GraphQL, message builder), sticker packs and SQLite auth state",
   "keywords": [
-    "sakata",
+    "iga",
     "baileys",
     "whatsapp",
     "whatsapp-api",
@@ -14,13 +14,13 @@
     "wabail",
     "whatsapp-bot"
   ],
-  "homepage": "t.me/sakata_real",
+  "homepage": "t.me/IgaBakarV1",
   "repository": {
     "type": "git",
-    "url": "t.me/sakata_real"
+    "url": "t.me/IgaBakarV1"
   },
   "license": "MIT",
-  "author": "SakataOffc",
+  "author": "iga-hub",
   "main": "lib/index.js",
   "files": [
     "lib/**/*",
